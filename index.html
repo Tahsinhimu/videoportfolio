@@ -1167,32 +1167,191 @@
         }
       }
     </style>
-  <style>
-#projects{--a:#00d4ff;padding:0 12px;font-family:'DM Sans',sans-serif}
-#projects .rp-tabs{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-#projects .rp-tabs button{padding:11px 26px;border-radius:40px;border:1px solid #234;background:#0d1620;color:#cfe;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer;transition:.3s}
-#projects .rp-tabs button:hover{border-color:var(--a);transform:translateY(-2px)}
-#projects .rp-tabs button.on{background:var(--a);color:#04121a;box-shadow:0 6px 24px #00d4ff55}
-#projects .rp-item{min-height:90vh;display:flex;align-items:center;justify-content:center}
-#projects .rp-card{box-sizing:border-box;width:min(1100px,100%);display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:center;padding:28px;border-radius:24px;background:linear-gradient(145deg,#101c28,#080e15);border:1px solid #00d4ff2e;box-shadow:0 30px 70px #0007;opacity:0;transform:translateY(60px) scale(.96);transition:opacity .7s,transform .7s}
-#projects .rp-card.in{opacity:1;transform:none}
-#projects .rp-card.tall{grid-template-columns:auto 1fr;width:min(820px,90%)}
-#projects iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:14px;margin:0}
-#projects .tall iframe{width:auto;height:min(70vh,580px);aspect-ratio:9/16}
-#projects h4{margin:0 0 14px;font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:1px;font-size:36px;line-height:1.1;color:#fff;text-align:left}
-#projects .rp-time{display:inline-block;padding:6px 14px;border-radius:30px;background:#00d4ff1a;color:var(--a);font-size:14px}
-#projects p{margin:18px 0 0;font-size:16px;line-height:1.7;color:#b8c7d6;text-align:left}
-@media(max-width:850px){#projects .rp-card{grid-template-columns:1fr}}
-.tour-ring{position:fixed;z-index:9998;border-radius:14px;pointer-events:none;box-shadow:0 0 0 3px #00d4ff,0 0 40px #00d4ff,0 0 0 200vmax #000c;animation:tIn .5s both}
-.tour-box{position:fixed;z-index:9999;box-sizing:border-box;width:340px;max-width:calc(100vw - 24px);font-family:'DM Sans',sans-serif;padding:22px;border-radius:18px;background:#0d1620;border:1px solid #00d4ff55;text-align:center}
-.tour-box p{margin:0 0 16px;color:#fff;font-size:16px;line-height:1.6;animation:tIn .5s .4s both}
-.tour-box button{padding:10px 34px;border:0;border-radius:30px;background:#00d4ff;color:#04121a;font-weight:700;cursor:pointer;animation:tIn .5s .9s both}
-@keyframes tIn{from{opacity:0;translate:0 14px}}
-@media(prefers-reduced-motion:reduce){#projects .rp-card,.tour-ring,.tour-box *{transition:none;animation:none}}
-#projects .rp-time svg{vertical-align:-2px;margin-right:6px}
-@media(max-width:850px){#projects .rp-card{padding:16px;gap:20px;justify-items:center}#projects .rp-card>*{width:100%}#projects .tall iframe{width:auto;max-width:100%;height:55vh}}
-</style>
-</head>
+    <style>
+      #projects {
+        --a: #00d4ff;
+        padding: 0 12px;
+        font-family: 'DM Sans', sans-serif;
+      }
+      #projects .rp-tabs {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      #projects .rp-tabs button {
+        padding: 11px 26px;
+        border-radius: 40px;
+        border: 1px solid #234;
+        background: #0d1620;
+        color: #cfe;
+        font-family: inherit;
+        font-weight: 600;
+        font-size: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      #projects .rp-tabs button:hover {
+        border-color: var(--a);
+        transform: translateY(-2px);
+      }
+      #projects .rp-tabs button.on {
+        background: var(--a);
+        color: #04121a;
+        box-shadow: 0 6px 24px #00d4ff55;
+      }
+      #projects .rp-item {
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #projects .rp-card {
+        box-sizing: border-box;
+        width: min(1100px, 100%);
+        display: grid;
+        grid-template-columns: 1.6fr 1fr;
+        gap: 36px;
+        align-items: center;
+        padding: 28px;
+        border-radius: 24px;
+        background: linear-gradient(145deg, #101c28, #080e15);
+        border: 1px solid #00d4ff2e;
+        box-shadow: 0 30px 70px #0007;
+        opacity: 0;
+        transform: translateY(60px) scale(0.96);
+        transition:
+          opacity 0.7s,
+          transform 0.7s;
+      }
+      #projects .rp-card.in {
+        opacity: 1;
+        transform: none;
+      }
+      #projects .rp-card.tall {
+        grid-template-columns: auto 1fr;
+        width: min(820px, 90%);
+      }
+      #projects iframe {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        border: 0;
+        border-radius: 14px;
+        margin: 0;
+      }
+      #projects .tall iframe {
+        width: auto;
+        height: min(70vh, 580px);
+        aspect-ratio: 9/16;
+      }
+      #projects h4 {
+        margin: 0 0 14px;
+        font-family: 'Bebas Neue', sans-serif;
+        font-weight: 400;
+        letter-spacing: 1px;
+        font-size: 36px;
+        line-height: 1.1;
+        color: #fff;
+        text-align: left;
+      }
+      #projects .rp-time {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: 30px;
+        background: #00d4ff1a;
+        color: var(--a);
+        font-size: 14px;
+      }
+      #projects p {
+        margin: 18px 0 0;
+        font-size: 16px;
+        line-height: 1.7;
+        color: #b8c7d6;
+        text-align: left;
+      }
+      @media (max-width: 850px) {
+        #projects .rp-card {
+          grid-template-columns: 1fr;
+        }
+      }
+      .tour-ring {
+        position: fixed;
+        z-index: 9998;
+        border-radius: 14px;
+        pointer-events: none;
+        box-shadow:
+          0 0 0 3px #00d4ff,
+          0 0 40px #00d4ff,
+          0 0 0 200vmax #000c;
+        animation: tIn 0.5s both;
+      }
+      .tour-box {
+        position: fixed;
+        z-index: 9999;
+        box-sizing: border-box;
+        width: 340px;
+        max-width: calc(100vw - 24px);
+        font-family: 'DM Sans', sans-serif;
+        padding: 22px;
+        border-radius: 18px;
+        background: #0d1620;
+        border: 1px solid #00d4ff55;
+        text-align: center;
+      }
+      .tour-box p {
+        margin: 0 0 16px;
+        color: #fff;
+        font-size: 16px;
+        line-height: 1.6;
+        animation: tIn 0.5s 0.4s both;
+      }
+      .tour-box button {
+        padding: 10px 34px;
+        border: 0;
+        border-radius: 30px;
+        background: #00d4ff;
+        color: #04121a;
+        font-weight: 700;
+        cursor: pointer;
+        animation: tIn 0.5s 0.9s both;
+      }
+      @keyframes tIn {
+        from {
+          opacity: 0;
+          translate: 0 14px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #projects .rp-card,
+        .tour-ring,
+        .tour-box * {
+          transition: none;
+          animation: none;
+        }
+      }
+      #projects .rp-time svg {
+        vertical-align: -2px;
+        margin-right: 6px;
+      }
+      @media (max-width: 850px) {
+        #projects .rp-card {
+          padding: 16px;
+          gap: 20px;
+          justify-items: center;
+        }
+        #projects .rp-card > * {
+          width: 100%;
+        }
+        #projects .tall iframe {
+          width: auto;
+          max-width: 100%;
+          height: 55vh;
+        }
+      }
+    </style>
+  </head>
   <body>
     <!-- ════════ NAV ════════ -->
     <nav>
@@ -1687,7 +1846,7 @@
 
         <!-- Social cards grid -->
         <div class="contact-socials">
-          <a
+          <!-- <a
             href="https://www.facebook.com/profile.php?id=61587324629105"
             target="_blank"
             class="social-card">
@@ -1700,8 +1859,8 @@
                 d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
             </svg>
             Facebook
-          </a>
-          <a
+          </a> -->
+          <!-- <a
             href="https://www.instagram.com/tahsinhimuu/"
             target="_blank"
             class="social-card">
@@ -1748,7 +1907,7 @@
                 fill="white" />
             </svg>
             Instagram
-          </a>
+          </a> -->
           <a
             href="https://www.linkedin.com/in/mahabubul-islam-himel/"
             target="_blank"
@@ -1792,10 +1951,10 @@
               <path
                 d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
             </svg>
-            Whatsapp
+            Whatsapp: 0177-104-5067
           </a>
 
-          <a
+          <!-- <a
             href="https://t.me/tahsinhimu71?text=Hi%20I%20saw%20your%20portfolio%20and%20want%20to%20work%20with%20you"
             class="social-card">
             <svg
@@ -1808,9 +1967,9 @@
                 d="M23.91 3.79L20.3 20.84c-.25 1.21-.98 1.5-2 .94l-5.5-4.07-2.66 2.57c-.3.3-.55.56-1.1.56-.72 0-.6-.27-.84-.95L6.3 13.7l-5.45-1.7c-1.18-.35-1.19-1.16.26-1.75l21.26-8.2c.97-.43 1.9.24 1.53 1.73z" />
             </svg>
             Telegram
-          </a>
+          </a> -->
 
-          <a
+          <!-- <a
             href="https://discord.com/users/1292902413543669925"
             class="social-card">
             <svg
@@ -1823,7 +1982,7 @@
                 d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z" />
             </svg>
             Discord
-          </a>
+          </a> -->
         </div>
       </div>
     </section>
@@ -1859,73 +2018,173 @@
         document.body.style.overflow = '';
       }
     </script>
-  <script>
-// ===== EDIT YOUR PROJECTS HERE =====
-// cat: "YouTube", "Instagram", "FB Ads" or "SaaS". id: the code after /embed/. tall: true for vertical videos.
-const projects = [
-  { cat: "YouTube", id: "36ewCvFvRr4", title: "Project title 1", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "YouTube", id: "DCV_cIutKVY", title: "Project title 2", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "YouTube", id: "cAWFxEcw3FU", title: "Project title 3", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "YouTube", id: "tjVThJFm0ns", title: "Project title 4", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "Instagram", id: "_bhPD58TpHk", tall: true, title: "Project title 5", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "Instagram", id: "rBGKajWVfjY", tall: true, title: "Project title 6", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "FB Ads", id: "TkZyRWk6l3k", tall: true, title: "Project title 7", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "FB Ads", id: "cGXCudG-dWc", tall: true, title: "Project title 8", time: "Add time taken", text: "Write 2-3 lines about this video." },
-  { cat: "FB Ads", id: "U0nLD3nybyg", tall: true, title: "Project title 9", time: "Add time taken", text: "Write 2-3 lines about this video." },
-];
-const tabs = document.querySelector(".rp-tabs"), list = document.querySelector(".rp-list");
-const seen = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); }
-}), { threshold: 0.2 });
+    <script>
+      // ===== EDIT YOUR PROJECTS HERE =====
+      // cat: "YouTube", "Instagram", "FB Ads" or "SaaS". id: the code after /embed/. tall: true for vertical videos.
+      const projects = [
+        {
+          cat: 'YouTube',
+          id: 'kNbfLvJSem4?si=87enYb5DAoxdIYwC',
+          title: 'Youtube Video 01(Educational)',
+          time: '3hr',
+          text: 'This is a demo video I did for this creator.',
+        },
+        {
+          cat: 'YouTube',
+          id: 'Zj2tREKceR8?si=jD36ptZoDX8MyhwY',
+          title: 'Youtube Video 02',
+          time: '4hr',
+          text: 'This is a demo video too.',
+        },
+        {
+          cat: 'YouTube',
+          id: 'cAWFxEcw3FU',
+          title: 'Ali Abdaal Style Editing',
+          time: '3days',
+          text: 'This client sent reference of Ali Abdaals video as reference. He wanted it to be edited this way as this will be used as a VSL too.',
+        },
 
-function show(cat) {
-  [...tabs.children].forEach(b => b.classList.toggle("on", b.textContent === cat));
-  seen.disconnect();
-  list.innerHTML = projects.filter(p => p.cat === cat).map(p => `
-    <div class="rp-item"><div class="rp-card ${p.tall ? "tall" : ""}">
-      <iframe src="https://www.youtube.com/embed/${p.id}" title="${p.title}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
-      <div><h4>${p.title}</h4><span class="rp-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> ${p.time}</span><p>${p.text}</p></div>
-    </div></div>`).join("");
-  list.querySelectorAll(".rp-card").forEach(c => seen.observe(c));
-}
-// Empty categories get no button
-const cats = ["YouTube", "Instagram", "FB Ads", "SaaS"].filter(c => projects.some(p => p.cat === c));
-cats.forEach(c => {
-  const b = document.createElement("button");
-  b.textContent = c;
-  b.onclick = () => show(c);
-  tabs.appendChild(b);
-});
-if (cats.length) show(cats[0]);
+        {
+          cat: 'Instagram',
+          id: '_bhPD58TpHk',
+          tall: true,
+          title: 'Instagram promotional reel',
+          time: '24hrs',
+          text: 'This was edited really under pressure, the client needed the finalized version by the next evening so we had to go through the first draft by the morning, although it did not take much revisions for the final draft but took a lot of effort to deliver the final file by the deadline',
+        },
+        {
+          cat: 'Instagram',
+          id: '36ewCvFvRr4',
+          tall: true,
+          title: 'Instagram promotional reel for HOME renovation COMPANY',
+          time: '24hrs',
+          text: 'This video was made to promote their business locally, they shared a reference that didn-t suit the video and way of expalining, so I suggested this style of editing as they just wanted something that looks premium. They accepted it and was happy with the service.',
+        },
+        {
+          cat: 'FB Ads',
+          id: 'cGXCudG-dWc',
+          tall: true,
+          title: 'Fb ads 01',
+          time: 'Add time taken',
+          text: 'Write 2-3 lines about this video.',
+        },
+        {
+          cat: 'FB Ads',
+          id: 'TkZyRWk6l3k',
+          tall: true,
+          title: 'Fb ads 02',
+          time: 'Add time taken',
+          text: 'Write 2-3 lines about this video.',
+        },
 
-// ===== HOMEPAGE VIDEO HIGHLIGHT =====
-setTimeout(() => {
-  const video = document.querySelector(".hero-video-wrap iframe");
-  const r0 = video && video.getBoundingClientRect();
-  if (!r0 || !r0.width || r0.bottom < 0) return;
-  const ring = document.createElement("div"), box = document.createElement("div");
-  ring.className = "tour-ring";
-  box.className = "tour-box";
-  box.setAttribute("role", "dialog");
-  box.innerHTML = "<p>To make it easy for you, I've explained everything about me in this video - go watch it to save energy and time</p><button>Okay</button>";
-  document.body.append(ring, box);
-  function place() {
-    const r = video.getBoundingClientRect(), h = box.offsetHeight, w = box.offsetWidth;
-    Object.assign(ring.style, { top: r.top + "px", left: r.left + "px", width: r.width + "px", height: r.height + "px" });
-    let top = r.bottom + 20, left = r.left + (r.width - w) / 2;
-    if (top + h > innerHeight) {
-      if (r.left > w + 30) { left = r.left - w - 20; top = r.top; }
-      else top = innerHeight - h - 12;
-    }
-    box.style.top = top + "px";
-    box.style.left = Math.max(12, Math.min(left, innerWidth - w - 12)) + "px";
-  }
-  const close = () => { ring.remove(); box.remove(); };
-  // keeps following the video while the page animates, scrolls or resizes
-  (function follow() { if (!ring.isConnected) return; place(); requestAnimationFrame(follow); })();
-  box.querySelector("button").onclick = close;
-  box.onkeydown = e => { if (e.key === "Escape") close(); };
-}, 300);
-</script>
-</body>
+        {
+          cat: 'FB Ads',
+          id: 'U0nLD3nybyg',
+          tall: true,
+          title: 'Fb ads 03',
+          time: 'Add time taken',
+          text: 'Write 2-3 lines about this video.',
+        },
+        {
+          cat: 'Youtube Ads',
+          id: '7RcX6s70vgc',
+          title: 'This was was made for paid Youtube ad.',
+          time: '2days',
+          text: '',
+        },
+      ];
+      const tabs = document.querySelector('.rp-tabs'),
+        list = document.querySelector('.rp-list');
+      const seen = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add('in');
+              seen.unobserve(e.target);
+            }
+          }),
+        { threshold: 0.2 },
+      );
+
+      function show(cat) {
+        [...tabs.children].forEach((b) =>
+          b.classList.toggle('on', b.textContent === cat),
+        );
+        seen.disconnect();
+        list.innerHTML = projects
+          .filter((p) => p.cat === cat)
+          .map(
+            (p) => `
+      <div class="rp-item"><div class="rp-card ${p.tall ? 'tall' : ''}">
+        <iframe src="https://www.youtube.com/embed/${p.id}" title="${p.title}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        <div><h4>${p.title}</h4><span class="rp-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> ${p.time}</span><p>${p.text}</p></div>
+      </div></div>`,
+          )
+          .join('');
+        list.querySelectorAll('.rp-card').forEach((c) => seen.observe(c));
+      }
+      // Empty categories get no button
+      const cats = ['YouTube', 'Instagram', 'FB Ads', 'Youtube Ads'].filter(
+        (c) => projects.some((p) => p.cat === c),
+      );
+      cats.forEach((c) => {
+        const b = document.createElement('button');
+        b.textContent = c;
+        b.onclick = () => show(c);
+        tabs.appendChild(b);
+      });
+      if (cats.length) show(cats[0]);
+
+      // ===== HOMEPAGE VIDEO HIGHLIGHT =====
+      setTimeout(() => {
+        const video = document.querySelector('.hero-video-wrap iframe');
+        const r0 = video && video.getBoundingClientRect();
+        if (!r0 || !r0.width || r0.bottom < 0) return;
+        const ring = document.createElement('div'),
+          box = document.createElement('div');
+        ring.className = 'tour-ring';
+        box.className = 'tour-box';
+        box.setAttribute('role', 'dialog');
+        box.innerHTML =
+          "<p>To make it easy for you, I've explained everything about me in this video - go watch it to save energy and time</p><button>Okay</button>";
+        document.body.append(ring, box);
+        function place() {
+          const r = video.getBoundingClientRect(),
+            h = box.offsetHeight,
+            w = box.offsetWidth;
+          Object.assign(ring.style, {
+            top: r.top + 'px',
+            left: r.left + 'px',
+            width: r.width + 'px',
+            height: r.height + 'px',
+          });
+          let top = r.bottom + 20,
+            left = r.left + (r.width - w) / 2;
+          if (top + h > innerHeight) {
+            if (r.left > w + 30) {
+              left = r.left - w - 20;
+              top = r.top;
+            } else top = innerHeight - h - 12;
+          }
+          box.style.top = top + 'px';
+          box.style.left =
+            Math.max(12, Math.min(left, innerWidth - w - 12)) + 'px';
+        }
+        const close = () => {
+          ring.remove();
+          box.remove();
+        };
+        // keeps following the video while the page animates, scrolls or resizes
+        (function follow() {
+          if (!ring.isConnected) return;
+          place();
+          requestAnimationFrame(follow);
+        })();
+        box.querySelector('button').onclick = close;
+        box.onkeydown = (e) => {
+          if (e.key === 'Escape') close();
+        };
+      }, 300);
+    </script>
+  </body>
 </html>
