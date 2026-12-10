@@ -1167,7 +1167,32 @@
         }
       }
     </style>
-  </head>
+  <style>
+#projects{--a:#00d4ff;padding:0 12px;font-family:'DM Sans',sans-serif}
+#projects .rp-tabs{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+#projects .rp-tabs button{padding:11px 26px;border-radius:40px;border:1px solid #234;background:#0d1620;color:#cfe;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer;transition:.3s}
+#projects .rp-tabs button:hover{border-color:var(--a);transform:translateY(-2px)}
+#projects .rp-tabs button.on{background:var(--a);color:#04121a;box-shadow:0 6px 24px #00d4ff55}
+#projects .rp-item{min-height:90vh;display:flex;align-items:center;justify-content:center}
+#projects .rp-card{box-sizing:border-box;width:min(1100px,100%);display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:center;padding:28px;border-radius:24px;background:linear-gradient(145deg,#101c28,#080e15);border:1px solid #00d4ff2e;box-shadow:0 30px 70px #0007;opacity:0;transform:translateY(60px) scale(.96);transition:opacity .7s,transform .7s}
+#projects .rp-card.in{opacity:1;transform:none}
+#projects .rp-card.tall{grid-template-columns:auto 1fr;width:min(820px,90%)}
+#projects iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:14px;margin:0}
+#projects .tall iframe{width:auto;height:min(70vh,580px);aspect-ratio:9/16}
+#projects h4{margin:0 0 14px;font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:1px;font-size:36px;line-height:1.1;color:#fff;text-align:left}
+#projects .rp-time{display:inline-block;padding:6px 14px;border-radius:30px;background:#00d4ff1a;color:var(--a);font-size:14px}
+#projects p{margin:18px 0 0;font-size:16px;line-height:1.7;color:#b8c7d6;text-align:left}
+@media(max-width:850px){#projects .rp-card{grid-template-columns:1fr}}
+.tour-ring{position:fixed;z-index:9998;border-radius:14px;pointer-events:none;box-shadow:0 0 0 3px #00d4ff,0 0 40px #00d4ff,0 0 0 200vmax #000c;animation:tIn .5s both}
+.tour-box{position:fixed;z-index:9999;box-sizing:border-box;width:340px;max-width:calc(100vw - 24px);font-family:'DM Sans',sans-serif;padding:22px;border-radius:18px;background:#0d1620;border:1px solid #00d4ff55;text-align:center}
+.tour-box p{margin:0 0 16px;color:#fff;font-size:16px;line-height:1.6;animation:tIn .5s .4s both}
+.tour-box button{padding:10px 34px;border:0;border-radius:30px;background:#00d4ff;color:#04121a;font-weight:700;cursor:pointer;animation:tIn .5s .9s both}
+@keyframes tIn{from{opacity:0;translate:0 14px}}
+@media(prefers-reduced-motion:reduce){#projects .rp-card,.tour-ring,.tour-box *{transition:none;animation:none}}
+#projects .rp-time svg{vertical-align:-2px;margin-right:6px}
+@media(max-width:850px){#projects .rp-card{padding:16px;gap:20px;justify-items:center}#projects .rp-card>*{width:100%}#projects .tall iframe{width:auto;max-width:100%;height:55vh}}
+</style>
+</head>
   <body>
     <!-- ════════ NAV ════════ -->
     <nav>
@@ -1449,227 +1474,9 @@
       <div class="section-label">Portfolio</div>
       <h2 class="section-title fade-up">Recent Projects</h2>
 
-      <div class="works-grid">
-        <!-- Card 1 — Reels: Replace VIDEO_ID with your actual YouTube reel video ID -->
-        <div class="work-card fade-up">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/_bhPD58TpHk?si=ZKHrvRZQS5wtEzYe"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-
-        <!-- Card 2 — Long Video: Replace VIDEO_ID with your actual YouTube long video ID -->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/36ewCvFvRr4?si=bQyOSQM-2ro04NMC"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-
-        <!-- Card 3 —  -->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/rBGKajWVfjY?si=BB3-_7_s6TvbCPJR"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-
-        <!---ADS_CARDS-->
-        <!--ads card 01-->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/TkZyRWk6l3k?si=NVMmxnyGQH0jvTa3"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-        <!--ads card 02-->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/cGXCudG-dWc?si=FWDHs08htiFYs7Al"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-        <!--ads card 03-->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/U0nLD3nybyg?si=PKOytPnEb-CaTpss"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-
-        <!---EXTRA LONG FROM-->
-        <!--Long_FORM_01-->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/DCV_cIutKVY?si=QAFXY5c-cJ5Rj32t"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-        <!--Long_FORM_02-->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/cAWFxEcw3FU?si=p86zwqWcq3GPam2M"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-        <!--Long_FORM_03-->
-        <div
-          class="work-card fade-up"
-          style="transition-delay: 0.1s">
-          <div class="work-card-inner">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/tjVThJFm0ns?si=nZ1Enn0JMtIGo5Es"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
-          </div>
-        </div>
+      <div id="projects">
+        <div class="rp-tabs"></div>
+        <div class="rp-list"></div>
       </div>
     </section>
 
@@ -2052,5 +1859,73 @@
         document.body.style.overflow = '';
       }
     </script>
-  </body>
+  <script>
+// ===== EDIT YOUR PROJECTS HERE =====
+// cat: "YouTube", "Instagram", "FB Ads" or "SaaS". id: the code after /embed/. tall: true for vertical videos.
+const projects = [
+  { cat: "YouTube", id: "36ewCvFvRr4", title: "Project title 1", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "YouTube", id: "DCV_cIutKVY", title: "Project title 2", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "YouTube", id: "cAWFxEcw3FU", title: "Project title 3", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "YouTube", id: "tjVThJFm0ns", title: "Project title 4", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "Instagram", id: "_bhPD58TpHk", tall: true, title: "Project title 5", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "Instagram", id: "rBGKajWVfjY", tall: true, title: "Project title 6", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "FB Ads", id: "TkZyRWk6l3k", tall: true, title: "Project title 7", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "FB Ads", id: "cGXCudG-dWc", tall: true, title: "Project title 8", time: "Add time taken", text: "Write 2-3 lines about this video." },
+  { cat: "FB Ads", id: "U0nLD3nybyg", tall: true, title: "Project title 9", time: "Add time taken", text: "Write 2-3 lines about this video." },
+];
+const tabs = document.querySelector(".rp-tabs"), list = document.querySelector(".rp-list");
+const seen = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); }
+}), { threshold: 0.2 });
+
+function show(cat) {
+  [...tabs.children].forEach(b => b.classList.toggle("on", b.textContent === cat));
+  seen.disconnect();
+  list.innerHTML = projects.filter(p => p.cat === cat).map(p => `
+    <div class="rp-item"><div class="rp-card ${p.tall ? "tall" : ""}">
+      <iframe src="https://www.youtube.com/embed/${p.id}" title="${p.title}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      <div><h4>${p.title}</h4><span class="rp-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> ${p.time}</span><p>${p.text}</p></div>
+    </div></div>`).join("");
+  list.querySelectorAll(".rp-card").forEach(c => seen.observe(c));
+}
+// Empty categories get no button
+const cats = ["YouTube", "Instagram", "FB Ads", "SaaS"].filter(c => projects.some(p => p.cat === c));
+cats.forEach(c => {
+  const b = document.createElement("button");
+  b.textContent = c;
+  b.onclick = () => show(c);
+  tabs.appendChild(b);
+});
+if (cats.length) show(cats[0]);
+
+// ===== HOMEPAGE VIDEO HIGHLIGHT =====
+setTimeout(() => {
+  const video = document.querySelector(".hero-video-wrap iframe");
+  const r0 = video && video.getBoundingClientRect();
+  if (!r0 || !r0.width || r0.bottom < 0) return;
+  const ring = document.createElement("div"), box = document.createElement("div");
+  ring.className = "tour-ring";
+  box.className = "tour-box";
+  box.setAttribute("role", "dialog");
+  box.innerHTML = "<p>To make it easy for you, I've explained everything about me in this video - go watch it to save energy and time</p><button>Okay</button>";
+  document.body.append(ring, box);
+  function place() {
+    const r = video.getBoundingClientRect(), h = box.offsetHeight, w = box.offsetWidth;
+    Object.assign(ring.style, { top: r.top + "px", left: r.left + "px", width: r.width + "px", height: r.height + "px" });
+    let top = r.bottom + 20, left = r.left + (r.width - w) / 2;
+    if (top + h > innerHeight) {
+      if (r.left > w + 30) { left = r.left - w - 20; top = r.top; }
+      else top = innerHeight - h - 12;
+    }
+    box.style.top = top + "px";
+    box.style.left = Math.max(12, Math.min(left, innerWidth - w - 12)) + "px";
+  }
+  const close = () => { ring.remove(); box.remove(); };
+  // keeps following the video while the page animates, scrolls or resizes
+  (function follow() { if (!ring.isConnected) return; place(); requestAnimationFrame(follow); })();
+  box.querySelector("button").onclick = close;
+  box.onkeydown = e => { if (e.key === "Escape") close(); };
+}, 300);
+</script>
+</body>
 </html>
